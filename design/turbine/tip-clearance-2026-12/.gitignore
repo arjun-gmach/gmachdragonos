@@ -1,0 +1,5 @@
+# CalculiX decks and raw results (~100 MB per material); regenerate with ./run.sh
+results/*/ccx/
+__pycache__/
+# keep the clearance tables (root .gitignore drops *.csv for rig logs)
+!results/*/clearance.csv
